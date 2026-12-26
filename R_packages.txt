@@ -1,0 +1,24 @@
+# Verified GSEA environment: R 4.5.0
+# CRAN
+readxl
+openxlsx
+writexl
+vegan
+permute
+ggplot2
+dplyr
+tibble
+data.table
+jsonlite
+patchwork
+scales
+ggrepel
+
+# Bioconductor
+ANCOMBC
+phyloseq
+edgeR
+DESeq2
+tximport
+fgsea  
+BiocParallel  
